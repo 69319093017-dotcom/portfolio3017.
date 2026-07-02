@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio | ธนาธิป วงษ์อนุ</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Prompt',sans-serif;scroll-behavior:smooth}
+
+body{
+background:#09090f;
+color:white;
+overflow-x:hidden;
+}
+
+body::before{
+content:"";
+position:fixed;
+width:300px;
+height:300px;
+background:#00bfff;
+border-radius:50%;
+filter:blur(150px);
+left:var(--x);
+top:var(--y);
+transform:translate(-50%,-50%);
+pointer-events:none;
+opacity:.4;
+transition:.08s;
+}
+
+header{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:30px;
+}
+
+.card{
+width:850px;
+max-width:95%;
+padding:40px;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(12px);
+border-radius:25px;
+display:flex;
+gap:40px;
+align-items:center;
+transition:.3s;
+box-shadow:0 0 30px rgba(0,0,0,.4);
+}
+
+.card:hover{
+transform:translateY(-8px) scale(1.02);
+box-shadow:0 20px 60px #00bfff55;
+}
+
+img{
+width:220px;
+height:220px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid #00bfff;
+}
+
+h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+h2{
+color:#00bfff;
+margin-bottom:15px;
+}
+
+p{
+line-height:1.8;
+opacity:.9;
+}
+
+button{
+margin-top:25px;
+padding:12px 28px;
+background:#00bfff;
+border:none;
+color:white;
+border-radius:40px;
+cursor:pointer;
+transition:.3s;
+font-size:17px;
+}
+
+button:hover{
+transform:scale(1.08);
+box-shadow:0 0 20px #00bfff;
+}
+
+section{
+max-width:1000px;
+margin:auto;
+padding:70px 20px;
+}
+
+.title{
+font-size:35px;
+margin-bottom:25px;
+color:#00bfff;
+}
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+gap:20px;
+}
+
+.skill{
+background:#17171f;
+padding:20px;
+border-radius:15px;
+text-align:center;
+transition:.3s;
+}
+
+.skill:hover{
+transform:translateY(-8px);
+background:#00bfff;
+}
+
+footer{
+text-align:center;
+padding:30px;
+opacity:.6;
+}
+
+@media(max-width:700px){
+
+.card{
+flex-direction:column;
+text-align:center;
+}
+
+img{
+width:180px;
+height:180px;
+}
+
+h1{
+font-size:30px;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="card">
+
+<img src="43076.jpg">
+
+
+<div>
+
+<h1>นายธนาธิป วงษ์อนุ</h1>
+
+<h2 id="typing"></h2>
+
+<p>
+
+นักศึกษาระดับ ปวส.1 แผนกเทคโนโลยีคอมพิวเตอร์
+วิทยาลัยเทคนิคอุบลราชธานี
+
+<br><br>
+
+ชื่นชอบการพัฒนาเว็บไซต์ เขียนโปรแกรม และเรียนรู้เทคโนโลยีใหม่ ๆ
+มีความรับผิดชอบ ทำงานเป็นทีมได้ดี พร้อมพัฒนาตัวเองอยู่เสมอ
+
+</p>
+
+<button onclick="document.getElementById('about').scrollIntoView()">
+About Me
+</button>
+
+</div>
+
+</div>
+
+</header>
+
+<section id="about">
+
+<h2 class="title">ข้อมูลส่วนตัว</h2>
+
+<p>
+
+👤 ชื่อ : นายธนาธิป วงษ์อนุ
+
+<br>
+
+🎂 วันเกิด : 25 ตุลาคม 2550
+
+<br>
+
+🏫 วิทยาลัยเทคนิคอุบลราชธานี
+
+<br>
+
+💻 แผนกเทคโนโลยีคอมพิวเตอร์
+
+<br>
+
+📚 ระดับ ปวส.1
+
+</p>
+
+</section>
+
+<section>
+
+<h2 class="title">Skills</h2>
+
+<div class="skills">
+
+<div class="skill">HTML</div>
+
+<div class="skill">CSS</div>
+
+<div class="skill">JavaScript</div>
+
+<div class="skill">PHP</div>
+
+<div class="skill">Python</div>
+
+<div class="skill">MySQL</div>
+
+<div class="skill">GitHub</div>
+
+<div class="skill">UI Design</div>
+
+</div>
+
+</section>
+
+<section>
+
+    <section id="experience">
+    <h2>Work Experience</h2>
+
+    <div class="experience-item">
+        <h3>Student Web Development Projects</h3>
+        <p><strong>Role:</strong> Front-End Developer</p>
+        <p><strong>Duration:</strong> 2025 - Present</p>
+        <ul>
+            <li>Created personal portfolio websites using HTML and CSS.</li>
+            <li>Designed user-friendly web page layouts.</li>
+            <li>Learned Git and GitHub for version control.</li>
+            <li>Practiced responsive web design and basic JavaScript.</li>
+        </ul>
+    </div>
+</section>
+
+<h2 class="title">เป้าหมาย</h2>
+
+<p>
+
+มุ่งมั่นพัฒนาทักษะด้านการเขียนโปรแกรมและการพัฒนาเว็บไซต์
+เพื่อก้าวสู่การเป็นนักพัฒนาซอฟต์แวร์ที่มีคุณภาพ
+พร้อมสร้างผลงานที่สามารถนำไปใช้งานได้จริง
+
+</p>
+
+</section>
+
+<footer>
+
+© 2026 Thanathip Wonganu
+
+</footer>
+
+<script>
+
+const txt="Computer Technology Student";
+let i=0;
+
+function type(){
+
+if(i<txt.length){
+
+typing.innerHTML+=txt.charAt(i);
+
+i++;
+
+setTimeout(type,80);
+
+}
+
+}
+
+type();
+
+document.addEventListener("mousemove",e=>{
+
+document.body.style.setProperty("--x",e.clientX+"px");
+
+document.body.style.setProperty("--y",e.clientY+"px");
+
+});
+
+const card=document.querySelector(".card");
+
+card.addEventListener("mousemove",e=>{
+
+let x=e.offsetX/card.offsetWidth-.5;
+
+let y=e.offsetY/card.offsetHeight-.5;
+
+card.style.transform=
+`rotateY(${x*15}deg) rotateX(${-y*15}deg)`;
+
+});
+
+card.addEventListener("mouseleave",()=>{
+
+card.style.transform="rotate(0)";
+
+});
+
+</script>
+
+<section>
+
+<h2 class="title">ผลงาน</h2>
+
+<div class="skills">
+
+<div class="skill">
+<h3>Portfolio Website</h3>
+<p>เว็บไซต์ Portfolio ส่วนตัว พร้อม Responsive และ Animation</p>
+</div>
+
+<div class="skill">
+<h3>Login System</h3>
+<p>ระบบสมัครสมาชิกและเข้าสู่ระบบด้วย PHP + MySQL</p>
+</div>
+
+<div class="skill">
+<h3>POS System</h3>
+<p>ระบบขายหน้าร้าน พร้อมจัดการสินค้าและรายงานยอดขาย</p>
+</div>
+
+<div class="skill">
+<h3>Student Project</h3>
+<p>โปรเจกต์ที่พัฒนาระหว่างการศึกษาในแผนกเทคโนโลยีคอมพิวเตอร์</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">ติดต่อ</h2>
+
+<p>📧 Email : thanathip@example.com</p>
+
+<br>
+
+<p>📱 Phone : 08X-XXX-XXXX</p>
+
+<br>
+
+<p>💻 GitHub : github.com/thanathip</p>
+
+<br>
+
+<p>📘 Facebook : Thanathip Wonganu</p>
+
+<br>
+
+<p>📍 จังหวัดอุบลราชธานี</p>
+
+<button
+onclick="window.location='mailto:thanathip@example.com'">
+ติดต่อผม
+</button>
+
+</section>
+
+</body>
+</html>
